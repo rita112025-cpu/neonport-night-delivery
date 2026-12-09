@@ -4,6 +4,8 @@
 
 玩家在虛構城市「霓虹港」的夜晚街道騎機車送外賣：到夜市攤位取餐，在時限內送到客人門口，同時要遵守紅綠燈、避開車流和測速照相。
 
+**線上遊玩：** https://rita112025-cpu.github.io/neonport-night-delivery/
+
 ## 玩法
 
 - 一班 4 分鐘。
@@ -33,6 +35,7 @@
 
 整個遊戲只有 `index.html` 一個檔案，不需要安裝或建置。
 
+- 線上遊玩：開啟 https://rita112025-cpu.github.io/neonport-night-delivery/ （由 GitHub Pages 從 `main` 分支發佈）
 - 直接用瀏覽器開啟 `index.html`，或
 - 用任何靜態網頁伺服器提供這個資料夾，例如：
 
