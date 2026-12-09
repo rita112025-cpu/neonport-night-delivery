@@ -58,3 +58,12 @@ python3 -m http.server 8000
 - 車輛只會直行，到城市邊界後從另一端出現，不會轉彎。
 - 沒有多人連線，也沒有故事劇情。
 - 只在無頭 Chromium（軟體繪圖）測試過，尚未在實體手機、實體 GPU 或 Safari 上驗證。
+
+## 授權
+
+本專案以 [MIT License](LICENSE) 授權。
+
+執行時從 CDN 載入的第三方資源不包含在本 repo 內，依各自的授權條款使用：
+
+- three.js：MIT License
+- Noto Sans TC（Google Fonts）：SIL Open Font License 1.1
